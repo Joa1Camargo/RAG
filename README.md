@@ -17,7 +17,7 @@ A compact *Retrieval-Augmented Generation* (RAG) implementation built on a knowl
 
 ## Getting started
 
-Python 3.10 or later is required.
+Python 3.9 or later is required.
 
 ```bash
 python -m venv .venv
@@ -52,7 +52,7 @@ Uma implementação enxuta de *Retrieval-Augmented Generation* (RAG) sobre uma b
 
 ### Como executar
 
-Requer Python 3.10 ou superior. Execute os mesmos comandos da seção [Getting started](#getting-started). Para criar o índice e fazer uma pergunta:
+Requer Python 3.9 ou superior. Execute os mesmos comandos da seção [Getting started](#getting-started). Para criar o índice e fazer uma pergunta:
 
 ```bash
 python -m simple_rag index
