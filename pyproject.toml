@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simple-rag-from-scratch"
+version = "0.1.0"
+description = "A small, local RAG pipeline backed by FAISS."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "faiss-cpu>=1.8.0",
+  "langchain-text-splitters>=0.3.0",
+  "sentence-transformers>=3.0.0",
+  "torch>=2.0.0",
+  "transformers>=4.40.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+simple-rag = "simple_rag.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

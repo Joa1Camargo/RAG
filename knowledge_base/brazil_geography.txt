@@ -1,0 +1,67 @@
+GEOGRAPHY OF BRAZIL: COMPREHENSIVE KNOWLEDGE BASE FOR RAG MODELS
+
+1. PHYSICAL DIMENSIONS AND GEOPOLITICAL BORDERS
+
+Brazil is the largest country in South America and the fifth largest in the world by land area. It occupies approximately 47% of the South American continent, covering an area of 8,515,767 square kilometers. It shares a land border with ten countries: Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela, and the French overseas territory of French Guiana. The only South American countries Brazil does not border are Chile and Ecuador.
+
+Coastal Geography: Brazil has an extensive coastline of 7,491 km along the Atlantic Ocean. Its territorial waters include several island groups, most notably Fernando de Noronha, the Abrolhos Archipelago, and Trindade and Martim Vaz.
+
+2. THE FIVE MACRO-REGIONS (IBGE CLASSIFICATION)
+
+The Brazilian Institute of Geography and Statistics (IBGE) classifies the territory into five major regions based on geographic, cultural, and economic similarities:
+
+- NORTH REGION (Região Norte): Comprising seven states (Acre, Amapá, Amazonas, Pará, Rondônia, Roraima, and Tocantins). It is the largest region by area, dominated by the Amazon Rainforest and the Amazon River basin. It has a low population density and high biodiversity.
+
+- NORTHEAST REGION (Região Nordeste): Comprising nine states (Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, and Sergipe). It features the "Sertão" (semi-arid interior) and a long tropical coastline. It was the first region of Brazil to be colonized by the Portuguese.
+
+- CENTRAL-WEST REGION (Região Centro-Oeste): Comprising three states (Goiás, Mato Grosso, Mato Grosso do Sul) and the Federal District (Brasília). This region is the heart of Brazilian agribusiness and contains the Pantanal wetlands.
+
+- SOUTHEAST REGION (Região Sudeste): Comprising four states (Espírito Santo, Minas Gerais, Rio de Janeiro, and São Paulo). It is the economic engine of Brazil, containing the largest cities and the highest population density.
+
+- SOUTH REGION (Região Sul): Comprising three states (Paraná, Rio Grande do Sul, and Santa Catarina). Located south of the Tropic of Capricorn, it has a subtropical climate and was heavily influenced by 19th-century European immigration.
+
+3. MAJOR BIOMES AND ECOSYSTEMS
+
+Brazil is a megadiverse country with six primary terrestrial biomes:
+
+- THE AMAZON (AMAZÔNIA): Covering nearly 40% of the national territory, it is the world's largest tropical rainforest. It is characterized by high precipitation, an equatorial climate, and a dense river network.
+
+- CERRADO: A vast tropical savanna region in the central highlands. It is the second-largest biome in Brazil and is vital for water distribution across the country's river basins.
+
+- ATLANTIC FOREST (MATA ATLÂNTICA): Extending along the Atlantic coast, this biome is a biodiversity hotspot. Although highly fragmented due to historical urbanization, it still contains thousands of endemic species.
+
+- CAATINGA: A semi-arid biome exclusive to the Brazilian Northeast. Vegetation consists of drought-resistant shrubs and cacti. It experiences high temperatures and seasonal rainfall.
+
+- PANTANAL: One of the world's largest tropical wetlands. Located primarily in Mato Grosso and Mato Grosso do Sul, it is a seasonal floodplain with a unique concentration of aquatic and terrestrial wildlife.
+
+- PAMPA: Located in the South, these are temperate grasslands. The landscape is characterized by rolling hills (coxilhas) and is traditionally used for livestock grazing.
+
+4. TOPOGRAPHY AND RELIEF
+
+Brazil's landscape is old and stable, lacking the high-altitude mountain ranges found in the Andes. The relief is generally divided into three categories:
+
+- PLATEAUS (PLANALTOS): These cover the majority of the territory. The Brazilian Highlands (Planalto Brasileiro) are subdivided into smaller sections like the Atlantic Plateau and the Central Plateau.
+
+- PLAINS (PLANÍCIES): The most significant are the Amazon Plain in the North, the Pantanal Plain in the West, and the Coastal Plains along the Atlantic.
+
+- DEPRESSIONS: Intermediary areas between plateaus and plains, such as the Sertão Depression.
+
+Highest Peak: Pico da Neblina, located in the Guiana Highlands (Amazonas state), reaching 2,994 meters above sea level.
+
+5. HYDROGRAPHY
+
+Brazil holds approximately 12% of the world's total fresh water.
+
+- AMAZON BASIN: The world's largest drainage basin. The Amazon River itself is the largest in volume and competes for the title of the longest river.
+
+- SÃO FRANCISCO RIVER: Known as the "River of National Integration," it crosses the Southeast and Northeast regions, providing vital water for irrigation and hydroelectricity in semi-arid zones.
+
+- PARANÁ BASIN: Part of the Platine system, it houses the Itaipu Dam, one of the world's largest hydroelectric power plants.
+
+6. CLIMATIC VARIATIONS
+
+- EQUATORIAL: Found in the North; hot and humid with rainfall throughout the year.
+- TROPICAL: Found in Central Brazil; distinct wet (summer) and dry (winter) seasons.
+- SEMI-ARID: Found in the Northeast; high temperatures with very low and irregular rainfall.
+- SUBTROPICAL: Found in the South; well-defined seasons with cold winters and hot summers.
+- HIGHLAND TROPICAL: Found in elevated areas of the Southeast; milder temperatures compared to the surrounding lowlands.
